@@ -106,3 +106,30 @@ h2 {
     width: 100px;
 }
 
+.quote-section {
+    background-color:#E5E7EB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px;
+}
+
+blockquote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    margin: 0;
+}
+
+.sign {
+    margin: 0;
+    font-weight: bold;
+    text-align: end;
+}
+
+.sign,
+blockquote {
+    width: 500px;
+}
+
