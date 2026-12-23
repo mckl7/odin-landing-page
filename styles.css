@@ -133,3 +133,39 @@ blockquote {
     width: 500px;
 }
 
+h3 {
+    color: white;
+    margin: 0;
+}
+
+.cta-section {
+    background-color: #3882F6;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    padding: 50px;
+    margin: 100px;
+    border-radius: 10px;
+}
+
+.cta-text {
+    color: #E5E7EB;
+    margin: 0;
+}
+
+.cta-button {
+    border: 1.5px solid white;
+}
+
+.footer {
+    background-color: #1F2937;
+    padding : 30px;
+}
+
+.text-footer {
+    margin: 0;
+    color:#E5E7EB;
+    text-align: center;
+    font-size: smaller;
+}
